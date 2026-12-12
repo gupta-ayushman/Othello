@@ -1,0 +1,9 @@
+[project]
+name = "reversi"
+version = "0.1.0"
+description = "A searchless ~0.9M-parameter Reversi/Othello transformer trained via alpha-beta distillation (ported from Pawn)"
+requires-python = ">=3.12"
+dependencies = [
+    "mlx>=0.31",
+    "numpy>=2.0",
+]

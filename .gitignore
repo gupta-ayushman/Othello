@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Large datasets & intermediate checkpoints
+data/
+checkpoints/
+weights/*
+!weights/reversi-1m-v3.safetensors
+!weights/reversi-1m-v3.json
+
+# Compiled C teacher binaries (auto-built by prep.py / dagger.py)
+teacher
+libteacher.dylib
+
+# Python / macOS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
